@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+id = "dop_master"
+version = "1.0.0"
+name = "DoP Master"
+tagline = "Professional cinematography toolkit and automated rendering"
+maintainer = "Berk Gedik"
+type = "add-on"
+icon = "Icon.png"
+
+blender_version_min = "4.2.0"
+
+website = "https://nowfive.tech"
+issue_tracker = "https://github.com/gedikberk/DoP-Master-Support/issues"
+
+license = [
+  "SPDX:GPL-3.0-or-later"
+]
+copyright = [
+  "2024-2026 Berk Gedik"
+]
+
+tags = ["Object", "Camera", "Lighting", "Render"]
